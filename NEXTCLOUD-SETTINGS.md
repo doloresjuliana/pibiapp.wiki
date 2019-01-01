@@ -12,7 +12,7 @@ To configure this connector you must have a user with administrator permissions 
 4. **Enter the Nexcloud URL**, preceded by the protocol and including the port if this is necessary (example: https://yournextcloud.com:4334).
 5. In the **initial path**, you must enter the name of the folder in which you will store the files from Frappe applications. For example, if you are going to store files from two frappe sites in the same cloud, you can put the name of the site so that the files of both sites are stored separately.
 6. **Enter the path where the WebDav API** of your Nexcloud is located, excluding the root part of the URL. It will usually be "/remote.php/webdav".
-7.- Press the button to test access to Nextcloud. A message will inform you if the credentials are correct to establish the connection, otherwise check the data and repeat the test.
+7. Press the button to **test access to Nextcloud**. A message will inform you if the credentials are correct to establish the connection, otherwise check the data and repeat the test.
 
 These steps are enough for the connection to work. Now you can determine some operating options of the system:
 
