@@ -22,6 +22,6 @@ These steps are enough for the connection to work. Now you can determine some op
 
    1. **Check "Enable Tagging"** if you want each attached file to be tagged.
 
-   2. **Set the level of complexity of the tagging. Check "Relational Tagging"** if you want the files attached to a transaction to receive tags depending on their relationship to others. For example, a purchase contract, a delivery note or an invoice will include the supplier's reference among its labels.
+   2. **Set the level of complexity of the tagging. Check "Relational Tagging"** if you want the files attached to a transaction to receive tags depending on their relationship to others. For example, a purchase contract, a delivery note or an invoice will include the supplier's reference among its labels. When this feature is activated, the tags that the user includes in the Frappe transaction are included as Nextcloud tags in the attached files
 
-10. Exclude modules that you do not want to integrate your attachments in Nextcloud. We recommend that you exclude the "Website" and "Core" modules, whose attached files should be stored on the Frappe server.
+10. Exclude modules that you do not want to integrate your attachments in Nextcloud. We recommend that you exclude the "Website" and "Core" modules, whose attached files should be stored on the Frappe server. It is recommended to also exclude the "Email" module. This way you can send original files and links to Nextcloud in the emails.
