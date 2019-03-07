@@ -11,7 +11,7 @@ In the file **apps/frappe/frappe/core/doctype/file/file.py** at the beginning of
 >       method = frappe.get_hooks('doc_events', app_name="pibiapp").get('File').get('get_content')
 >       if method:
 >               method = frappe.get_attr(method[0])
->               ********return method(self)
+>               return method(self)
 
 ### **Versions prior to 12**
 
